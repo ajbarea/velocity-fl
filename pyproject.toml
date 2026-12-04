@@ -7,7 +7,7 @@ name = "velocity-fl"
 version = "0.1.0"
 description = "The 'uv' of Federated Learning — high-performance, Rust-backed FL orchestration"
 readme = "README.md"
-license = "Apache-2.0"
+license = "MIT"
 license-files = ["LICENSE"]
 requires-python = ">=3.12,<3.15"
 classifiers = [
